@@ -1,0 +1,5 @@
+[2024-01-20 10:30:00,123] [INFO] {main} [org.wso2.carbon.core.internal.CarbonCoreService] - Starting WSO2 Carbon...
+[2024-01-20 10:30:05,999] [ERROR] {http-thread} [org.wso2.carbon.apimgt.impl.utils.APIUtil] - Error occurred while invoking remote service.
+	java.lang.NullPointerException: something was null
+[2024-01-20 10:31:00,001] [WARN] {worker-1} [org.wso2.carbon.some.Component] - Potential issue detected.
+
